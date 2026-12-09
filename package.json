@@ -1,0 +1,9 @@
+{
+  "name": "ashden-manor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ashden Manor one-page wedding venue site with the MatchMaker pricing tool",
+  "scripts": {
+    "test": "node --test tests/pricing.test.mjs"
+  }
+}
